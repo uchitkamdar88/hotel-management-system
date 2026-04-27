@@ -1,0 +1,3 @@
+Run Command in Terminal:
+gcc main.c room.c customer.c booking.c auth.c -o hotel_system
+./hotel_system
